@@ -4,7 +4,6 @@
 * What triggers initiation? Proximity? 
 * Who attacks first? (Based on attacker / defender - keep randomized first) 
 
-
 ## Position
 * Cycle
 * Jump to position
@@ -54,4 +53,17 @@
 * Hide in
 * Defend
 * Shoot from
-* Surpass
+* Pass by
+
+## Multiple Armies
+* Attacked from both sides (cut off line of retreat) 
+* Army splitting to face both sides
+* Armies owned by different players
+* Passing through / past an army? 
+
+# Design
+
+## Army Controller
+
+## Army AI / Attitude
+ 
